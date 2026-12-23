@@ -31,6 +31,8 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
+.env
+.env*.local
 .env*
 
 # vercel
@@ -39,3 +41,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local python rag backend
+venv/
+.venv/
+__pycache__/
+chroma_db/
+*.sqlite3
+*.pdf
+rag_backend/.venv/
+rag_backend/storage/
+**/__pycache__/
+*.py[cod]
